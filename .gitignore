@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.csv
+*.xlsx
+*.xls
+*.pkl
+*.joblib
+models/
+data/
+outputs/
+*.png
+*.pdf
